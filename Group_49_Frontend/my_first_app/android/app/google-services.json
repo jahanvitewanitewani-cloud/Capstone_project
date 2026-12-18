@@ -1,0 +1,38 @@
+{
+  "project_info": {
+    "project_number": "314947311521",
+    "project_id": "happypaws-492923",
+    "storage_bucket": "happypaws-492923.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:314947311521:android:YOUR_ANDROID_HASH",
+        "android_client_info": {
+          "package_name": "com.example.my_first_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "314947311521-1nndpp6so52q6i88n7qr210m4o5inui6.apps.googleusercontent.com",
+          "client_type": 3
+        },
+        {
+          "client_id": "314947311521-taufjgjioh951vnoi1hcg2pmaor3u1kd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.my_first_app",
+            "certificate_hash": "07A0B79E7B7916A5E1B4DE40FD398AAE7762E391"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhrn5Qo7FoQhCcirm7q4u-nDRAdWKtLDg"
+        }
+      ],
+      "services": {}
+    }
+  ],
+  "configuration_version": "1"
+}
